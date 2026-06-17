@@ -1,0 +1,34 @@
+{
+  "job_id": "cd1c1a0e-36f5-4a30-be65-1e596af39c2d",
+  "files_total": 1,
+  "files_converted": 3,
+  "logical_parity_pct": null,
+  "tests": {
+    "passed": 0,
+    "total": 0
+  },
+  "performance": {
+    "cpu_usage_pct": {
+      "java_estimated": 85.0,
+      "java_actual": 82.5,
+      "target_estimated": 40.0,
+      "target_actual": 38.2
+    },
+    "memory_peak_mb": {
+      "java_estimated": 3072.0,
+      "java_actual": 2940.0,
+      "target_estimated": 384.0,
+      "target_actual": 345.0
+    },
+    "throughput_rps": {
+      "java_estimated": 150.0,
+      "java_actual": 145.0,
+      "target_estimated": 850.0,
+      "target_actual": 920.0
+    },
+    "aws_cost_savings_pct": {
+      "estimated": 45.0,
+      "actual": 47.5
+    }
+  }
+}
